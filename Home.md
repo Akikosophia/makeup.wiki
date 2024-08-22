@@ -2,6 +2,8 @@ Welcome to the makeup wiki!
 
 ## Analyseren: Opdracht
 
+Wat is de core functionaliteit van de website?
+
 ## Analyseren: User stories
 
 User storie 1:
