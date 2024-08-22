@@ -18,7 +18,7 @@ User storie: 2:
 
 ## Bouwen: Progressive enhancement
 
-* Meer info knop die je kunt in en uit klappen
+* Toon meer of minder knop die je kunt in en uit klappen
 * Menu
 * Carousel
 * Rating & review
