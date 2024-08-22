@@ -12,18 +12,17 @@ User storie: 2:
 
 ### Ontwerpen: Schetsen van de pagina's
 
-<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/8bdd337a-32c4-4b68-a6aa-4e240630270c">
-
-<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/060dd22c-4b77-41f3-94c5-8983365e71f7">
-
+* Overzichtspagina
 <img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/f70f5821-0f70-434b-a141-ade9f7c2f533">
 
+* Detail pagina
+<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/060dd22c-4b77-41f3-94c5-8983365e71f7">
+
+* Detail pagina
 <img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/469305cb-7584-44b8-9a28-f1cfca1cae05">
 
-
-* Overzichtspagina
-* Detail pagina
 * Product pagina
+<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/8bdd337a-32c4-4b68-a6aa-4e240630270c">
 
 ## Bouwen: Progressive enhancement
 
