@@ -2,17 +2,13 @@ Welcome to the makeup wiki!
 
 ## Analyseren: Opdracht
 
-Wat is de core functionaliteit van de website?
-
 ## Analyseren: User stories
 
-User storie 1:
+Ontwerpen: Schets
 
-User storie: 2:
+<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/a50ddf22-d646-476b-aa57-c6066a977887">
 
-## Analyseren: Uml diagram:
-
-### Ontwerpen: Schetsen van de pagina's
+### Ontwerpen: Schetsen van desktop pagina's
 
 * Overzichtspagina
 <img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/f70f5821-0f70-434b-a141-ade9f7c2f533">
@@ -26,6 +22,18 @@ User storie: 2:
 * Product pagina
 <img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/8bdd337a-32c4-4b68-a6aa-4e240630270c">
 
+### Ontwerpen: Schetsen Mobile First
+
+### Overzichtspagina 
+<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/27e193f6-adab-468b-89ef-d7cdcd779a51">
+
+### Detailpagina
+
+<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/c61850f6-33d6-4630-a187-fd52e9479a7d">
+
+### Productpagina
+<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/df225fa2-6b08-4fac-a622-2c6796031e5a">
+
 ## Bouwen: Progressive enhancement
 
 * Toon meer of minder knop die je kunt in en uit klappen
@@ -35,7 +43,24 @@ User storie: 2:
 
 ## Ontwerpen: Breakdown schets
 
+### Rating & review
+<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/139a2ed7-b8c3-43a9-b718-0c3dbf6890fb">
+
+### Winkelmand
+<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/e2e61c7f-f634-4454-acc6-72e64ef55191">
+
+### Carousel
+<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/22d068ce-3cc5-48fa-98ba-0c7b2aafe3d5">
+
+### Toon meer of minder
+<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/0cb078b6-28ad-468b-aea6-b43d61d82e36">
+
 ### Menu
 <img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/29cdced6-1068-4176-9175-7408eb64e662">
+
+
+
+
+
 
 
