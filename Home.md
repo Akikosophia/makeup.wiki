@@ -2,7 +2,13 @@ Welcome to the makeup wiki!
 
 ## Analyseren: Opdracht
 
+Wat is de core functionaliteit van de website? De gebruiker wil een rating en beoordeling kunnen geven van het product.
+
 ## Analyseren: User stories
+
+User storie 1: De gebruiker wil een rating en beoordeling kunnen geven van het product.
+
+User storie 2: De gebruiker wil een meer informatie kunnen lezen van de beschrijving van het product.
 
 Ontwerpen: Schets
 
