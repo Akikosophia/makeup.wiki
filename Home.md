@@ -10,6 +10,7 @@ User storie 1: De gebruiker wil een rating en beoordeling kunnen geven van het p
 
 User storie 2: De gebruiker wil een meer informatie kunnen lezen van de beschrijving van het product.
 
+
 ### Ontwerpen: Schets
 
 <img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/a50ddf22-d646-476b-aa57-c6066a977887">
