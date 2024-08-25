@@ -6,7 +6,7 @@ Wat is de core functionaliteit van de website? De gebruiker wil een rating en be
 
 ## Analyseren: User stories
 
-User storie 1: De gebruiker wil een rating en beoordeling kunnen geven van het product.
+User storie 1: De gebruiker wil een rating en beoordeling kunnen geven en ook zien van het product.
 
 ### Ontwerpen: Schets
 
