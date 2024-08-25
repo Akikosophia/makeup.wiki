@@ -38,6 +38,11 @@ User storie 1: De gebruiker wil een rating en beoordeling kunnen geven en ook zi
 ### Productpagina
 <img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/user-attachments/assets/df225fa2-6b08-4fac-a622-2c6796031e5a">
 
+## Aanpassing schetsen
+![20240825_231538](https://github.com/user-attachments/assets/e4a7e7b4-d3d1-4909-8207-cb0dc981d745)
+
+![20240825_231546](https://github.com/user-attachments/assets/477265bd-242e-49c5-8e02-9e5188c5039e)
+
 ## Bouwen: Progressive enhancement
 
 * Toon meer of minder knop die je kunt in en uit klappen
